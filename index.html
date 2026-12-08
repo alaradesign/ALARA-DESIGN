@@ -1,6 +1,5 @@
-
 // ALARA DESIGN — V1.2
-// Catálogo de invitaciones digitales
+// Catálogo oficial de invitaciones digitales
 
 const catalogo = [
   {
@@ -86,15 +85,25 @@ const catalogo = [
   }
 ];
 
+// ELEMENTOS DEL CATÁLOGO
+
 const filters = document.querySelector('#filters');
 const cards = document.querySelector('#cards');
 
+// CREACIÓN DE ELEMENTOS
+
 function el(tag, cls, text) {
+
   const e = document.createElement(tag);
+
   if (cls) e.className = cls;
   if (text) e.textContent = text;
+
   return e;
+
 }
+
+// MOSTRAR INVITACIONES
 
 function render(category) {
 
@@ -112,6 +121,8 @@ function render(category) {
 
     cover.style.setProperty('--tone', item.tono);
     cover.style.setProperty('--ink', item.tinta);
+
+    // PORTADA DE LA INVITACIÓN
 
     if (item.imagen) {
 
@@ -134,7 +145,10 @@ function render(category) {
       );
 
       cover.append(sample);
+
     }
+
+    // INFORMACIÓN DEL DISEÑO
 
     const details = el('div', 'details');
 
@@ -142,6 +156,8 @@ function render(category) {
       el('p', 'eyebrow', item.categoria),
       el('h3', '', item.nombre)
     );
+
+    // DEMOSTRACIÓN INTERACTIVA
 
     if (item.demo) {
 
@@ -160,9 +176,16 @@ function render(category) {
     } else {
 
       details.append(
-        el('p', 'muted', 'Demostración próximamente')
+        el(
+          'p',
+          'muted',
+          'Demostración próximamente'
+        )
       );
+
     }
+
+    // COTIZACIÓN POR WHATSAPP
 
     const quote = el(
       'a',
@@ -174,22 +197,33 @@ function render(category) {
       'https://wa.me/526692481161?text=' +
       encodeURIComponent(
         'Hola Alara Design, me interesa una invitación estilo ' +
-        item.nombre + '.'
+        item.nombre +
+        '. Me gustaría recibir información y cotización.'
       );
 
     quote.target = '_blank';
     quote.rel = 'noopener';
 
     details.append(quote);
+
     card.append(cover, details);
+
     cards.append(card);
+
   }
+
 }
+
+// FILTROS DEL CATÁLOGO
 
 const categorias = [
   'Todas',
-  ...new Set(catalogo.map(x => x.categoria))
+  ...new Set(
+    catalogo.map(x => x.categoria)
+  )
 ];
+
+filters.replaceChildren();
 
 for (const category of categorias) {
 
@@ -210,12 +244,17 @@ for (const category of categorias) {
         'aria-pressed',
         String(other === b)
       );
+
     }
 
     render(category);
+
   });
 
   filters.append(b);
+
 }
+
+// INICIAR CATÁLOGO
 
 render('Todas');
