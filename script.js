@@ -6,7 +6,9 @@ const catalogo = [
  {nombre:'Fancy Flower Girl',categoria:'Cumpleaños',simbolo:'❀',tono:'#f4e3dc',tinta:'#965363',imagen:'',demo:''},
  {nombre:'Champagne Christmas',categoria:'Posadas',simbolo:'✧',tono:'#e9dfcc',tinta:'#80653d',imagen:'',demo:''},
  {nombre:'Navidad empresarial',categoria:'Eventos empresariales',simbolo:'★',tono:'#dce5df',tinta:'#345747',imagen:'',demo:''},
- {nombre:'Celebración especial',categoria:'Cumpleaños',simbolo:'♡',tono:'#f4e8d8',tinta:'#8b6048',imagen:'',demo:''}
+ {nombre:'Celebración especial',categoria:'Cumpleaños',simbolo:'♡',tono:'#f4e8d8',tinta:'#8b6048',imagen:'',demo:''},
+ {nombre:'Bridal Party',categoria:'Despedidas de soltera',simbolo:'♡',tono:'#f5dce5',tinta:'#a04c70',imagen:'',demo:''},
+ {nombre:'Moments of Gratitude',categoria:'Agradecimientos',simbolo:'✧',tono:'#f1e7d3',tinta:'#80653d',imagen:'',demo:''}
 ];
 const filters=document.querySelector('#filters'), cards=document.querySelector('#cards');
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;}
