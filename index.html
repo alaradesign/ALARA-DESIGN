@@ -18,7 +18,8 @@ const catalogo = [
  {nombre:'Unicorn Magic',codigo:'AS-001',categoria:'Bautizos',categorias:['Bautizos','Cumpleaños infantiles'],simbolo:'✿',tono:'#f8e1eb',tinta:'#985778',imagen:'unicorn-magic.jpg',video:'unicorn-magic.mp4',demo:'https://alaradesign.github.io/Bautizo-Ailed-A/'},
  {nombre:'Aventura jurásica',categoria:'Cumpleaños infantiles',simbolo:'❧',tono:'#dce4cc',tinta:'#34492e',imagen:'',demo:''},
  {nombre:'Fancy Flower Girl',categoria:'Cumpleaños',simbolo:'❀',tono:'#f4e3dc',tinta:'#965363',imagen:'',demo:''},
- {nombre:'Champagne Christmas',categoria:'Posadas',simbolo:'✧',tono:'#e9dfcc',tinta:'#80653d',imagen:'',demo:''},
+ {nombre:'Champagne Christmas',codigo:'AS-003',categoria:'Posadas',simbolo:'✧',tono:'#e9dfcc',tinta:'#80653d',imagen:'champagne-christmas.jpg',video:'champagne-christmas.mp4',demo:'https://alaradesign.github.io/Navidad-Familia-Alapizco-2026/'},
+ {nombre:'Christmas Family',codigo:'AS-004',categoria:'Posadas',simbolo:'★',tono:'#e9dfcc',tinta:'#80653d',imagen:'christmas-family.jpg',video:'christmas-family.mp4',demo:'https://alaradesign.github.io/Navidad-Familia-Aramburo-2026/'},
  {nombre:'Navidad empresarial',categoria:'Eventos empresariales',simbolo:'★',tono:'#dce5df',tinta:'#345747',imagen:'',demo:''},
  {nombre:'Celebración especial',categoria:'Cumpleaños',simbolo:'♡',tono:'#f4e8d8',tinta:'#8b6048',imagen:'',demo:''},
  {nombre:'Bridal Party',categoria:'Despedidas de soltera',simbolo:'♡',tono:'#f5dce5',tinta:'#a04c70',imagen:'',demo:''},
@@ -29,6 +30,7 @@ const essential = [
  {nombre:'Cowboy Christmas',codigo:'AE-001',categoria:'Posadas',simbolo:'★',tono:'#f6f1e7',tinta:'#073d2d',imagen:'cowboy-christmas.jpg',demo:''},
  {nombre:'Christmas Sweater',codigo:'AE-002',categoria:'Posadas',simbolo:'★',tono:'#f6f1e7',tinta:'#073d2d',imagen:'christmas-sweater.jpg',demo:''},
  {nombre:'Cuento de princesas',categoria:'XV años',simbolo:'♛',tono:'#e9ddef',tinta:'#694879',imagen:'',demo:''},
+ {nombre:'Champagne Christmas',categoria:'Posadas',simbolo:'✧',tono:'#e9dfcc',tinta:'#80653d',imagen:'',demo:''},
  ...catalogo.filter(x=>!x.codigo).map(x=>({...x,imagen:'',demo:''}))
 ];
 const details = ['Números de mesa','Menús','Etiquetas','Stickers','Mantelitos','Tarjetas','Códigos QR para fotografías'].map(nombre=>({nombre,categoria:nombre,simbolo:'✿',tono:'#f1e7d3',tinta:'#80653d',imagen:'',demo:''}));
